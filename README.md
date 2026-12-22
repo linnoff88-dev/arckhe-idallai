@@ -1,32 +1,32 @@
-[![arckhe-idallai — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-idallai/)
-
 # arckhe-idallai — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-idallai](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-idallai/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-idallai/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-idallai/](https://linnoff88-dev.github.io/arckhe-idallai/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `assets/` | Conteúdo publicado |
-| `curso1-fundamentos/` | Conteúdo publicado |
-| `curso2-laboratorio-de-imagem/` | Conteúdo publicado |
-| `curso3-olhar-de-diretor/` | Conteúdo publicado |
-| `curso4-pipeline-e-camera/` | Conteúdo publicado |
-| `curso5-acao-e-performance/` | Conteúdo publicado |
-| `curso6-do-roteiro-ao-filme/` | Conteúdo publicado |
-| `curso7-central-de-recursos/` | Conteúdo publicado |
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
+- `assets`
+- `config.js`
+- `curso1-fundamentos`
+- `curso2-laboratorio-de-imagem`
+- `curso3-olhar-de-diretor`
+- `curso4-pipeline-e-camera`
+- `curso5-acao-e-performance`
+- `curso6-do-roteiro-ao-filme`
+- `curso7-central-de-recursos`
+- `en`
+- `es`
+- `i18n`
 
-## Navegação
+## Na mesma família (N2)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-idallai/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-idallai)
+Outros projetos do núcleo **N2** — Produção de vídeo — fábricas, motores e pipelines:
+
+- [magi2](https://linnoff88-dev.github.io/arckhe-magi2/guia/)
+- [microdramas-auto](https://linnoff88-dev.github.io/arckhe-microdramas-auto/guia/)
+- [formacao-cinema-ia-fabrica-v72](https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-idallai](https://github.com/linnoff88-dev/arckhe-idallai)
+ARCKHÉ AI · [arckhe-idallai](https://github.com/linnoff88-dev/arckhe-idallai)
